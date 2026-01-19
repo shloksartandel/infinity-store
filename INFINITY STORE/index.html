@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Infinity Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="logo">Infinity Store</div>
+    </header>
+
+    <section class="hero">
+      <button class="nav left" onclick="prevHero()">‹</button>
+
+      <div class="hero-main">
+        <img id="heroImg">
+        <div class="hero-title" id="heroTitle"></div>
+      </div>
+
+      <div class="hero-side" id="heroSide"></div>
+
+      <button class="nav right" onclick="nextHero()">›</button>
+    </section>
+
+    <section class="row">
+      <h2>Trending</h2>
+      <div class="cards" id="trending"></div>
+    </section>
+
+    <section class="row">
+      <h2>Popular</h2>
+      <div class="cards" id="popular"></div>
+    </section>
+
+    <section class="row">
+      <h2>New Releases</h2>
+      <div class="cards" id="new"></div>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
